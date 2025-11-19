@@ -1,4 +1,4 @@
-# wg-etcd-client
+# etcd3-async-client
 
 A lightweight gRPC-based **etcd v3 Python client** supporting both **async** and **sync** usage.
 
