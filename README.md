@@ -20,7 +20,7 @@ Built directly from official `.proto` files—no external wrapper libraries—su
 From PyPI:
 
 ```bash
-pip install wg-etcd-client
+pip install etcd3-async-client
 ```
 
 ## From local build:
