@@ -1,0 +1,25 @@
+[project]
+name = "etcd3-async-client"
+version = "0.3.1"
+description = "Async Python client for etcd v3 using grpc.aio"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+
+authors = [
+  { name = "ton5169", email = "" }
+]
+
+dependencies = [
+    "grpcio",
+    "grpcio-tools",
+    "protobuf",
+    "googleapis-common-protos",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
